@@ -1,1 +1,30 @@
-/* You can add global styles to this file, and also import other style files */
+/* Ajustar anchos máximos de Bootstrap */
+@media (min-width: 576px) {
+  .container {
+    max-width: 600px; /* antes 540px */
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 800px; /* antes 720px */
+  }
+}
+
+@media (min-width: 992px) {
+  .container {
+    max-width: 1080px; /* antes 960px */
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1320px; /* antes 1140px */
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1520px; /* antes 1320px */
+  }
+}/* You can add global styles to this file, and also import other style files */

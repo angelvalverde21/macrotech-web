@@ -1,0 +1,36 @@
+<div class="container-fluid my-4">
+  <div class="row">
+
+    <!-- Filtros en versión grande -->
+    <div class="col-lg-3 d-none d-lg-block">
+    </div>
+
+    <div class="col-12 col-lg-9">
+      <!-- Dropdown de filtros en pantallas pequeñas -->
+      <div class="mb-3 d-lg-none">
+
+        <app-filters></app-filters>
+
+        <div class="dropdown">
+          <button
+            class="btn btn-outline-secondary dropdown-toggle w-100"
+            type="button"
+            data-bs-toggle="dropdown"
+            data-bs-display="static"
+            aria-expanded="false">
+            Filtros
+          </button>
+          <div class="dropdown-menu p-3 w-100" style="max-height: 400px; overflow-y: auto;">
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid de productos -->
+      <div class="d-grid gap-4 product-grid">
+        @for (product of filteredProducts; track $index) {
+          <app-product-card [product]="product"></app-product-card>
+        }
+      </div>
+    </div>
+  </div>
+</div>

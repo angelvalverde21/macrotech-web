@@ -1,0 +1,23 @@
+.product-grid {
+  display: grid;
+  gap: 1rem; /* espacio entre tarjetas */
+  grid-template-columns: repeat(2, 1fr); /* xs y sm → 2 columnas */
+}
+
+@media (min-width: 768px) { /* md */
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 992px) { /* lg */
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1200px) { /* xl */
+  .product-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

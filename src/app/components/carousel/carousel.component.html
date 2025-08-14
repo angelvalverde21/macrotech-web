@@ -1,0 +1,31 @@
+@if (images) {
+	<ngb-carousel>
+		<ng-template ngbSlide>
+			<div class="picsum-img-wrapper">
+				<img src="https://placehold.co/1400x800" [lazyImg]="images[0]" width="100%" alt="Random first slide" />
+			</div>
+			<div class="carousel-caption">
+				<h3>Primer Carousel</h3>
+				<p>Nulla vitae elit libero, a pharetra augue mollis interdum.</p>
+			</div>
+		</ng-template>
+		<ng-template ngbSlide>
+			<div class="picsum-img-wrapper">
+				<img src="https://placehold.co/1400x800" [lazyImg]="images[1]" width="100%" alt="Random second slide" />
+			</div>
+			<div class="carousel-caption">
+				<h3>Primer Carousel</h3>
+				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+			</div>
+		</ng-template>
+		<ng-template ngbSlide>
+			<div class="picsum-img-wrapper">
+				<img src="https://placehold.co/1400x800" [lazyImg]="images[2]" width="100%" alt="Random third slide" />
+			</div>
+			<div class="carousel-caption">
+				<h3>Primer Carousel</h3>
+				<p>Praesent commodo cursus magna, vel scelerisque nisl consectetur.</p>
+			</div>
+		</ng-template>
+	</ngb-carousel>
+}

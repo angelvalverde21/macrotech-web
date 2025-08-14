@@ -1,0 +1,14 @@
+<div class="card h-100 shadow-sm">
+    <!-- La imagen del src es la imagen del placeHolder y la imagen de lazyImg sera la imagen final cuando se termine de cargar -->
+    <img [src]="product.image" class="card-img-top" alt="Producto" [lazyImg]="product.image" >
+    <div class="card-body d-flex flex-column">
+        <h6 class="card-title text-center">{{ product.name }}</h6>
+        <!-- <p class="card-text text-muted mb-2">{{ product.description }}</p> -->
+        <div class="mt-auto">
+            <p class=" mb-2 text-center" style="font-size: 14pt; font-weight: 200;">{{ product.price | currency:'PEN':'symbol':'1.2-2' }}</p>
+            <a [routerLink]="['/','catalog','details']"  class="btn btn-outline-dark w-100">
+                Detalles
+            </a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,12 @@
+<app-carousel></app-carousel>
+
+<div class="container my-4">
+  <div class="d-grid gap-4  product-grid" >
+
+    @for (product of products; track $index) {
+        <app-product-card [product]="product"></app-product-card>
+    }
+    <!-- Más productos aquí -->
+
+  </div>
+</div>

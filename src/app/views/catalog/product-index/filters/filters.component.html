@@ -1,0 +1,40 @@
+<div class="row">
+    <div class="col">
+        <div ngbDropdown class="d-inline-block w-100">
+            <button type="button" class="btn btn-outline-secondary w-100" id="dropdownForm1" ngbDropdownToggle>
+                Toggle dropdown
+            </button>
+
+            <div ngbDropdownMenu aria-labelledby="dropdownForm1" class="w-100 p-4">
+
+                <!-- Marca -->
+                <h5 class="mb-2">Marca</h5>
+                @for (brand of brands; track brand.id) {
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" [value]="brand.id">
+                    <label class="form-check-label">{{ brand.name }}</label>
+                </div>
+                }
+
+                <!-- Categoría -->
+                <h5 class="mt-3 mb-2">Categoría</h5>
+                @for (category of categories; track category.id) {
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" [value]="category.id">
+                    <label class="form-check-label">{{ category.name }}</label>
+                </div>
+                }
+
+                <!-- Precio -->
+                <h5 class="mt-3 mb-2">Precio</h5>
+                <div class="mb-2">
+                    <input type="number" class="form-control" placeholder="Mínimo">
+                </div>
+                <div>
+                    <input type="number" class="form-control" placeholder="Máximo">
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
